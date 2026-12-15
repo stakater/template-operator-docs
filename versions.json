@@ -85,13 +85,6 @@
     "aliases": []
   },
   {
-    "version": "ci-docs-target-pull-request",
-    "title": "ci-docs-target-pull-request",
-    "aliases": [
-      "latest"
-    ]
-  },
-  {
     "version": "chore-regenerate-api-reference",
     "title": "chore-regenerate-api-reference",
     "aliases": []
